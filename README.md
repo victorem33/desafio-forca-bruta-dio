@@ -57,8 +57,6 @@ nmap -sV -sC -p- -T4 192.168.56.101
 | 5432/tcp | postgresql | — |
 | 6667/tcp | irc | Versão com backdoor conhecido (UnrealIRCd) |
 
-> Evidência: `images/nmap_scan.png`
-
 ---
 
 ## 📝 Etapa 2 — Criação das Wordlists
@@ -74,7 +72,7 @@ user
 ftp
 ```
 
-**`wordlists/senhas.txt`**
+**`wordlists/passwords.txt`**
 ```
 msfadmin
 admin
@@ -164,13 +162,11 @@ Como extensão deste laboratório, os seguintes cenários podem ser explorados f
 ├── README.md
 ├── wordlists/
 │   ├── usuarios.txt
-│   └── senhas.txt
+│   └── passwords.txt
 └── images/
-    ├── nmap_scan.png
-    └── medusa_ftp_bruteforce.png
+    ├── host-only.png
+    └── bruteforce.png
 ```
-
----
 
 ## 👤 Autor
 

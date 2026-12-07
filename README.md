@@ -27,7 +27,7 @@ Compreender, na prática, como funcionam ataques de força bruta contra diferent
 
 ```
 [ Kali Linux ] <---- Rede Host-Only (isolada) ----> [ Metasploitable2 ]
- 192.168.56.101                                       192.168.56.101*
+ 192.168.56.102                                       192.168.56.101
 ```
 *IPs atribuídos automaticamente pelo adaptador host-only do VirtualBox; podem variar conforme o ambiente.*
 
@@ -166,8 +166,3 @@ Como extensão deste laboratório, os seguintes cenários podem ser explorados f
 └── images/
     ├── host-only.png
     └── bruteforce.png
-```
-
-## 👤 Autor
-
-Projeto desenvolvido por [Seu Nome] como parte do desafio prático de Segurança da Informação da [DIO (Digital Innovation One)](https://www.dio.me/).
